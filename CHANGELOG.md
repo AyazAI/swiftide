@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.35.2](https://github.com/bosun-ai/swiftide/compare/v0.35.1...v0.35.2) - 2026-12-28
+
+### Bug fixes
+
+- [713a939](https://github.com/bosun-ai/swiftide/commit/713a9397988679aaecd04d600e1ef1584412081d) *(agents)*  Don't overwrite a tool's stop when resuming an agent ([#1286](https://github.com/bosun-ai/swiftide/pull/1286))
+
+- [42e478b](https://github.com/bosun-ai/swiftide/commit/42e478b99ac2e45d2f99d7e389c41811a726329a)  Avoid panic truncating non-ASCII data URLs ([#1291](https://github.com/bosun-ai/swiftide/pull/1291))
+
+
+**Full Changelog**: https://github.com/bosun-ai/swiftide/compare/0.35.1...0.35.2
+
+
+
 ## [0.35.1](https://github.com/bosun-ai/swiftide/compare/v0.35.0...v0.35.1) - 2026-12-23
 
 ### Bug fixes
